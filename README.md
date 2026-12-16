@@ -1,59 +1,72 @@
-# TrabalhoFinal
+# 📋 Gestão de Atividades
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.17.
+Aplicação web para gerenciamento de tarefas, desenvolvida com Angular. O projeto utiliza um quadro no estilo Kanban para organizar atividades em diferentes etapas, permitindo acompanhar o andamento das tarefas de forma visual.
 
-## Development server
+## 🎨 Prévia do projeto
 
-To start a local development server, run:
+![Quadro de atividades](./screenshots/tela-inicial.png)
 
-```bash
-ng serve
-```
+![Cadastro de atividades](./screenshots/cadastro-atividade.png)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+![Gerenciamento de usuários](./screenshots/gerenciamento-usuarios.png)
 
-## Code scaffolding
+## ✨ Funcionalidades
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- Organização de atividades em um quadro Kanban com três etapas: A fazer, Em andamento e Concluída.
+- Movimentação de atividades entre as etapas por meio de arrastar e soltar.
+- Cadastro, edição, listagem e exclusão de atividades.
+- Definição de prioridade, categoria e data para as atividades.
+- Cadastro, edição, listagem e exclusão de usuários.
+- Associação de usuários às atividades.
+- Consulta das atividades associadas a cada usuário.
+- Armazenamento dos dados no navegador utilizando IndexedDB.
 
-```bash
-ng generate component component-name
-```
+## 💻 Tecnologias
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Angular 19
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap 5
+- Bootstrap Icons
+- Angular CDK
+- Dexie.js
+- SweetAlert2
 
-```bash
-ng generate --help
-```
+## ⚙️ Como executar localmente
 
-## Building
+**Pré-requisitos:** Node.js e npm instalados.
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+Clone o repositório:
 
 ```bash
-ng e2e
+git clone https://github.com/triciaaalves/trabalho-final-angular.git
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Entre na pasta do projeto:
 
-## Additional Resources
+```bash
+cd trabalho-final-angular
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Instale as dependências:
+
+```bash
+npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
+npm start
+```
+
+Após iniciar, acesse no navegador:
+
+```text
+http://localhost:4200/
+```
+
+## 💾 Armazenamento de dados
+
+O projeto utiliza o Dexie.js para trabalhar com o IndexedDB do navegador, armazenando informações de usuários, atividades e associações entre eles.
